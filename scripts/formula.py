@@ -51,7 +51,9 @@ class Damn < Formula
     # Macs on Apple silicon (the releases have no Intel Mac binary).
     depends_on arch: :arm64
 
-{block("aarch64-apple-darwin", 4)}  end
+    on_arm do
+{block("aarch64-apple-darwin", 6)}    end
+  end
 
   on_linux do
     # Sound for games (the binary links ALSA).

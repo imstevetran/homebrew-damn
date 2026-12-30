@@ -10,12 +10,14 @@ class Damn < Formula
     # Macs on Apple silicon (the releases have no Intel Mac binary).
     depends_on arch: :arm64
 
-    url "https://github.com/imstevetran/damn/releases/download/v0.7.0/elysium-0.7.0-aarch64-apple-darwin.gz"
-    sha256 "dc692baf36a92cc9acb2746846bd3fbd7ef1ba41ead5b46c319c7438d70fc776"
+    on_arm do
+      url "https://github.com/imstevetran/damn/releases/download/v0.7.0/elysium-0.7.0-aarch64-apple-darwin.gz"
+      sha256 "dc692baf36a92cc9acb2746846bd3fbd7ef1ba41ead5b46c319c7438d70fc776"
 
-    resource "dpm" do
-      url "https://github.com/imstevetran/damn/releases/download/v0.7.0/epm-0.7.0-aarch64-apple-darwin.gz"
-      sha256 "0f674f0da71b045cace8c4469a5afa937a88e77f01fe2a792bd9461ba4555335"
+      resource "dpm" do
+        url "https://github.com/imstevetran/damn/releases/download/v0.7.0/epm-0.7.0-aarch64-apple-darwin.gz"
+        sha256 "0f674f0da71b045cace8c4469a5afa937a88e77f01fe2a792bd9461ba4555335"
+      end
     end
   end
 
