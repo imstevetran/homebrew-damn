@@ -3,7 +3,7 @@
 class Damn < Formula
   desc "One programming language for every platform: apps, games, web, tools"
   homepage "https://damnlang.org"
-  version "0.7.5"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
@@ -11,12 +11,12 @@ class Damn < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/imstevetran/damn/releases/download/v0.7.5/elysium-0.7.5-aarch64-apple-darwin.gz"
-      sha256 "0cd213bccd3878f53435d3949841025e5089d352b6164c8281d70cc2b20ccefa"
+      url "https://github.com/imstevetran/damn/releases/download/v0.8.0/elysium-0.8.0-aarch64-apple-darwin.gz"
+      sha256 "747dc16cc8879139c130ce6729f29e79cb999784edc75584b156d63358753740"
 
       resource "dpm" do
-        url "https://github.com/imstevetran/damn/releases/download/v0.7.5/dpm-0.7.5-aarch64-apple-darwin.gz"
-        sha256 "51faa07958b63c2a2f4324f87a1aa228aeaa32d7d01aa51b04a34e822d07e192"
+        url "https://github.com/imstevetran/damn/releases/download/v0.8.0/dpm-0.8.0-aarch64-apple-darwin.gz"
+        sha256 "5560c63ab5acc5ad19b2613cf465bd31baa5211eaf079e44f1e38c673c489c1c"
       end
     end
   end
@@ -26,21 +26,21 @@ class Damn < Formula
     depends_on "alsa-lib"
 
     on_arm do
-      url "https://github.com/imstevetran/damn/releases/download/v0.7.5/elysium-0.7.5-aarch64-unknown-linux-gnu.gz"
-      sha256 "63257583e7cedf8f1ee3a762ef78c3fe91335fe013310afe11fe47b71772531e"
+      url "https://github.com/imstevetran/damn/releases/download/v0.8.0/elysium-0.8.0-aarch64-unknown-linux-gnu.gz"
+      sha256 "5bebd6bba329fe839f8128491b0bef409d7f5b989a4458534aa8cb24bde56c2c"
 
       resource "dpm" do
-        url "https://github.com/imstevetran/damn/releases/download/v0.7.5/dpm-0.7.5-aarch64-unknown-linux-gnu.gz"
-        sha256 "facbe397d4b015def0bfb80fe3727c526b853a4ca953e3a09e61d6dd5b5fc888"
+        url "https://github.com/imstevetran/damn/releases/download/v0.8.0/dpm-0.8.0-aarch64-unknown-linux-gnu.gz"
+        sha256 "a0f5257e0a3230eeb221e635a71f1a97c5ea57c8e47feb178fe86a6810dcf486"
       end
     end
     on_intel do
-      url "https://github.com/imstevetran/damn/releases/download/v0.7.5/elysium-0.7.5-x86_64-unknown-linux-gnu.gz"
-      sha256 "3e4e4342923e6769ef2622346a12dc98101caabd2d50a3a4cc04f96602efd51f"
+      url "https://github.com/imstevetran/damn/releases/download/v0.8.0/elysium-0.8.0-x86_64-unknown-linux-gnu.gz"
+      sha256 "d090029458e9081261f5d45236d74a46fe620d663ef68e3cd2d408297aa71b43"
 
       resource "dpm" do
-        url "https://github.com/imstevetran/damn/releases/download/v0.7.5/dpm-0.7.5-x86_64-unknown-linux-gnu.gz"
-        sha256 "d37d9223d937606ecd9f28ee5e50984164580d4f9fea1f30c090fc041fbe6f1c"
+        url "https://github.com/imstevetran/damn/releases/download/v0.8.0/dpm-0.8.0-x86_64-unknown-linux-gnu.gz"
+        sha256 "d4d66ab8c0d5e8142da3dcf570dd6b5dd30c2bf3b9fdf6cdd0dc906df7d3eb82"
       end
     end
   end
